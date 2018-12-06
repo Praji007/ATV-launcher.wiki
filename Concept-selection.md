@@ -3,3 +3,6 @@ https://user-images.githubusercontent.com/42519032/49570119-cce99380-f95b-11e8-8
 
 Concept 2
 https://user-images.githubusercontent.com/42519032/49570318-57ca8e00-f95c-11e8-9a75-709a92773bd7.png
+
+Concept 3
+https://user-images.githubusercontent.com/42519032/49570393-93655800-f95c-11e8-9705-c85c9be34300.png
