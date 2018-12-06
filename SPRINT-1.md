@@ -5,11 +5,6 @@ sprint 1 concist of the movement of the tanker on the ground and it also moves 3
 
 2)Wheel https://user-images.githubusercontent.com/42519032/49568204-5007eb00-f956-11e8-941b-b006071af940.png
 
-Sprint planning 
+Sprint planning
 
-
-
-
-
-
-Flow chart 
+Flow chart  https://user-images.githubusercontent.com/42519032/49572168-37e99900-f961-11e8-86a6-ab51ab7866f8.png
