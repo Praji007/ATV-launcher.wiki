@@ -8,3 +8,5 @@ sprint 1 concist of the movement of the tanker on the ground and it also moves 3
 Sprint planning
 
 Flow chart  https://user-images.githubusercontent.com/42519032/49572168-37e99900-f961-11e8-86a6-ab51ab7866f8.png
+
+Circuit diagram 
