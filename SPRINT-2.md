@@ -5,3 +5,6 @@ https://user-images.githubusercontent.com/42519032/49573749-c4498b00-f964-11e8-8
 
 Circuit diagram 
 https://user-images.githubusercontent.com/42519032/49576888-3d001580-f96c-11e8-91e7-15c30331609b.png
+
+B O M
+https://user-images.githubusercontent.com/42519032/49572495-f5748c00-f961-11e8-80c2-4dc1d5f7a9b2.png
