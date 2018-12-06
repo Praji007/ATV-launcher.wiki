@@ -8,3 +8,4 @@ https://user-images.githubusercontent.com/42519032/49572890-c1e63180-f962-11e8-8
 https://user-images.githubusercontent.com/42519032/49573029-096cbd80-f963-11e8-8305-e43db3d8d39b.png
 
 4. Black box
+https://user-images.githubusercontent.com/42519032/49573172-5ea8cf00-f963-11e8-9f95-2f2aad0c2a9d.png
