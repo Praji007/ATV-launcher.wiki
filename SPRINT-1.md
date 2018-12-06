@@ -9,4 +9,4 @@ Sprint planning
 
 Flow chart  https://user-images.githubusercontent.com/42519032/49572168-37e99900-f961-11e8-86a6-ab51ab7866f8.png
 
-Circuit diagram 
+Circuit diagram https://user-images.githubusercontent.com/42519032/49568674-ab86a880-f957-11e8-993c-4ec8d20c2ea3.png
