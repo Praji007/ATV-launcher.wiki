@@ -1,1 +1,1 @@
-Welcome to the ATV-launcher wiki!
+ Indian army is looking forward for an autonomous missile launching tanker. The tanker should be all terrain moveable, wireless controlled and is supposed to launch at a time 4 missiles continuously. abstract ??? Pertinent Gathering information
